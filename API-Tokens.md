@@ -1,0 +1,1 @@
+Cloudflare now supports api tokens - the two versions of config above show the different config elements required depending on if you are using the legacy api key (less secure) or the new api token (preferred). You will have to create you own api token and scope it accordingly.
