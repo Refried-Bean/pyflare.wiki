@@ -19,5 +19,5 @@ You will need to create a config.json file in the same folder as pyflare.py - th
 }
 ```
 
-ttl -> 1=automatic
-proxied -> default=false
+* ttl -> 1=automatic 
+* proxied -> default=false
