@@ -1,1 +1,1 @@
-Welcome to the pyflare wiki!
+[config.json](config.json)
